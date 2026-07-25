@@ -1,0 +1,1 @@
+document.addEventListener('click',e=>{const b=e.target.closest('[data-toggle-sidebar]');if(b){document.getElementById('sidebar')?.classList.toggle('open')}});document.querySelectorAll('[data-confirm]').forEach(x=>x.addEventListener('click',e=>{if(!confirm(x.dataset.confirm||'Lanjutkan?'))e.preventDefault()}));
